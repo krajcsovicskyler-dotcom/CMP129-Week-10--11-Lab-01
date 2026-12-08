@@ -2,10 +2,10 @@
 
 ## Student Information
 
-- Student name:
-- Week:
-- Lab:
-- Date:
+- Student name: kyler k
+- Week: 10-11
+- Lab: 1
+- Date: 11/19/26
 
 ## AI Use
 
